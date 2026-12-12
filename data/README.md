@@ -1,3 +1,21 @@
 # Data availability
 
-Raw and linked provider-level data are not included in this public repository. Obtain the relevant CMS Medicare Physician & Other Practitioners data and the October 2026 HHS-OIG LEIE snapshot from the sources in the main README. The scripts expect the original study's prepared files under `data/`, including Virginia 2024 provider and provider-service CSVs, 2019–2023 Virginia provider CSV, HCPCS descriptions, filtered LEIE CSV and national case-control/setting PSV files. These intermediate files require preparation; an end-to-end acquisition pipeline is not included. Do not publish named provider anomaly rankings.
+The original archive does not contain raw or intermediate provider-level datasets. Obtain the relevant historical files from:
+
+- [CMS by Provider and Service](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service) (2024)
+- [CMS by Provider](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider) (2019–2024)
+- [HHS-OIG LEIE](https://oig.hhs.gov/exclusions/exclusions_list.asp) (October 2026 snapshot)
+
+Filter CMS records to Virginia (Rndrng_Prvdr_State_Abrvtn = VA), preserve identifiers as strings locally, and prepare the expected files:
+
+| File | Preparation |
+|---|---|
+| va_2024_provider_service.csv | Virginia provider-service records |
+| va_2024_provider.csv | Virginia provider records |
+| va_2019_2023_provider.csv | Concatenate annual Virginia provider records with a year column |
+| hcpcs_desc.csv | Unique HCPCS_Cd and HCPCS_Desc fields |
+| leie_npi_or_va_2026-10.csv | October 2026 LEIE, records with nonzero NPI or Virginia address |
+| national_case_control_sample.psv | Derived from the national browser script |
+| national_2019_setting_sample.psv | Historical case-control sample with facility share and directory group size |
+
+The original preparation code for the setting sample is not included. A current LEIE download is not necessarily the historical snapshot. Run scripts from the repository root. Do not redistribute linked individual provider scores.
