@@ -44,3 +44,18 @@ Python, pandas, NumPy, scikit-learn, statsmodels, JavaScript.
 Kwame Amponsem Bremang — Applied Researcher, Beakr.
 
 [GitHub portfolio](https://github.com/kab56213)
+
+## Repository guide
+
+- [Full research report](report/REPORT.md)
+- [Virginia billing analysis](code/analyze.py)
+- [Longitudinal validation](code/validate.py)
+- [National statistical analysis](code/national.py)
+- [Practice-setting analysis](code/setting.py)
+- [National data acquisition and scoring](code/national_browser_job.js)
+- [Data availability](data/README.md)
+- [Results and reproduction notes](results/README.md)
+
+## Running the analysis
+
+Install Python 3.10+ and run `python -m pip install -r requirements.txt`. Obtain the prepared input datasets described in the data documentation. From the repository root, run `python code/analyze.py`, `python code/validate.py`, `python code/national.py`, and `python code/setting.py` as the relevant inputs become available. The national browser script describes its own acquisition workflow. Full reproduction requires the original historical snapshots and intermediate files; it has not been independently verified.
