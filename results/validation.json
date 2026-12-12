@@ -1,0 +1,60 @@
+{
+  "provider_years": 84109,
+  "providers": 28793,
+  "positive_provider_years": 16,
+  "positive_providers": 11,
+  "positive_providers_fraud_type": 6,
+  "excl_types": {
+    "1128a1": 5,
+    "1128b4": 4,
+    "1128a4": 1,
+    "1128a2": 1
+  },
+  "auc_iso": 0.6182284791837608,
+  "auc_fraud_iso": 0.5462399260140044,
+  "iso_top2pct_rate": 0,
+  "iso_top2pct_captured": 0,
+  "iso_top5pct_rate": 0.0002376425855513308,
+  "iso_top5pct_captured": 1,
+  "iso_top10pct_rate": 0.00011886366337810531,
+  "iso_top10pct_captured": 1,
+  "auc_excess": 0.6491206164603475,
+  "auc_fraud_excess": 0.7706962610648699,
+  "excess_top2pct_rate": 0.0005938242280285036,
+  "excess_top2pct_captured": 1,
+  "excess_top5pct_rate": 0.0007129277566539924,
+  "excess_top5pct_captured": 3,
+  "excess_top10pct_rate": 0.00047545465351242125,
+  "excess_top10pct_captured": 4,
+  "base_rate": 0.0001902293452543723,
+  "auc_excess_95ci": [
+    0.47041665094596696,
+    0.8253916280347073
+  ],
+  "auc_iso_95ci": [
+    0.4449705620701137,
+    0.7522309202793033
+  ],
+  "median_z_excluded_vs_not": {
+    "l_srv_pb": [
+      0.752,
+      0
+    ],
+    "l_allowed_ps": [
+      -0.101,
+      0
+    ],
+    "l_markup": [
+      -0.317,
+      0
+    ],
+    "l_codes": [
+      0.107,
+      0
+    ],
+    "resid": [
+      0.833,
+      0
+    ]
+  }
+}
