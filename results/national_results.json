@@ -1,0 +1,102 @@
+{
+  "provider_years_scored": 3438674,
+  "later_excluded_provider_years": 758,
+  "later_excluded_fraud_type": 387,
+  "auc_weighted_mean": {
+    "services per patient": 0.619,
+    "payment per service": 0.471,
+    "charge markup": 0.376,
+    "distinct codes billed": 0.457,
+    "unexplained spend per patient": 0.606,
+    "comb": 0.618
+  },
+  "auc_fraud_weighted_mean": {
+    "services per patient": 0.637,
+    "payment per service": 0.456,
+    "charge markup": 0.376,
+    "distinct codes billed": 0.469,
+    "unexplained spend per patient": 0.632,
+    "comb": 0.64
+  },
+  "top_capture_zres": {
+    "0.01": "42 of 758",
+    "0.02": "63 of 758",
+    "0.05": "121 of 758",
+    "0.1": "194 of 758"
+  },
+  "top_capture_zlv": {
+    "0.01": "38 of 758",
+    "0.02": "69 of 758",
+    "0.05": "125 of 758",
+    "0.1": "190 of 758"
+  },
+  "top_capture_comb": {
+    "0.01": "50 of 758",
+    "0.02": "75 of 758",
+    "0.05": "128 of 758",
+    "0.1": "198 of 758"
+  },
+  "odds_ratio_per_1_robust_sd": {
+    "services per patient": [
+      1.16,
+      1.1,
+      1.23
+    ],
+    "payment per service": [
+      0.93,
+      0.87,
+      0.98
+    ],
+    "charge markup": [
+      0.83,
+      0.79,
+      0.88
+    ],
+    "distinct codes billed": [
+      0.88,
+      0.84,
+      0.91
+    ],
+    "unexplained spend per patient": [
+      1.15,
+      1.08,
+      1.23
+    ]
+  },
+  "cv_auc_combined_model": 0.663,
+  "sample_auc_single": {
+    "services per patient": 0.618,
+    "payment per service": 0.473,
+    "charge markup": 0.376,
+    "distinct codes billed": 0.457,
+    "unexplained spend per patient": 0.607
+  },
+  "sample_auc_low_markup": 0.624,
+  "case_types": {
+    "1128a1": 288,
+    "1128b4": 269,
+    "1128a4": 95,
+    "1128a3": 43,
+    "1128b7": 25,
+    "1128a2": 19,
+    "1128b1": 10,
+    "1128b3": 4
+  },
+  "case_median_z": {
+    "services per patient": 0.53,
+    "payment per service": -0.11,
+    "charge markup": -0.49,
+    "distinct codes billed": -0.17,
+    "unexplained spend per patient": 0.45
+  },
+  "top_specialties_cases": {
+    "Family Practice": 149,
+    "Internal Medicine": 122,
+    "Nurse Practitioner": 64,
+    "Psychiatry": 39,
+    "Emergency Medicine": 35,
+    "Podiatry": 29,
+    "Anesthesiology": 27,
+    "Certified Registered Nurse Anesthetist (CRNA)": 23
+  }
+}
