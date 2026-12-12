@@ -1,6 +1,7 @@
-.venv/
+data/*
+!data/README.md
+results/provider_scores.csv
 __pycache__/
 *.pyc
+.venv/
 .env
-data/
-results/provider_scores.csv
