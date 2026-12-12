@@ -4,6 +4,10 @@
 
 Exploratory healthcare analytics investigating differences in Medicare billing among comparable providers and associations between billing patterns and subsequent HHS-OIG exclusions.
 
+[![Source checks](https://github.com/kab56213/medicare-billing-analysis/actions/workflows/checks.yml/badge.svg)](https://github.com/kab56213/medicare-billing-analysis/actions/workflows/checks.yml)
+
+[Read full report](report/REPORT.md) · [Explore aggregate results](results/README.md) · [Reproduction notes](report/METHODOLOGY_NOTES.md)
+
 ## Research highlights
 
 | Metric | Reported result |
@@ -16,6 +20,8 @@ Exploratory healthcare analytics investigating differences in Medicare billing a
 | Top 1% enrichment for combined volume/residual score | 6.6× |
 
 These are reported study results, not independently reproduced here. Volume and patient-adjustment findings are from the Virginia analysis, not the national cohort.
+
+![Selected archived research findings](report/findings.svg)
 
 ## Methods
 
@@ -45,6 +51,20 @@ Kwame Amponsem Bremang — Applied Researcher, Beakr.
 
 [GitHub portfolio](https://github.com/kab56213)
 
+## Analytical workflow
+
+```mermaid
+flowchart TD
+ A[CMS provider and service summaries] --> B[Filter and construct billing features]
+ B --> C[Specialty and geographic peer groups]
+ C --> D[Patient-profile regression and robust scores]
+ D --> E[Isolation Forest and spending residuals]
+ F[HHS-OIG exclusion snapshot] --> G[Later-exclusion labels]
+ E --> H[ROC-AUC and top-k evaluation]
+ G --> H
+ H --> I[Aggregate research results]
+```
+
 ## Repository guide
 
 - [Full research report](report/REPORT.md)
@@ -54,8 +74,15 @@ Kwame Amponsem Bremang — Applied Researcher, Beakr.
 - [Practice-setting analysis](code/setting.py)
 - [National data acquisition and scoring](code/national_browser_job.js)
 - [Data availability](data/README.md)
-- [Results and reproduction notes](results/README.md)
+- [All six archived numerical result files](results/README.md)
+- [Methodology and limitations](report/METHODOLOGY_NOTES.md)
+- [Findings visualization](report/findings.svg)
+- [Source checks](.github/workflows/checks.yml)
 
 ## Running the analysis
 
 Install Python 3.10+ and run `python -m pip install -r requirements.txt`. Obtain the prepared input datasets described in the data documentation. From the repository root, run `python code/analyze.py`, `python code/validate.py`, `python code/national.py`, and `python code/setting.py` as the relevant inputs become available. The national browser script describes its own acquisition workflow. Full reproduction requires the original historical snapshots and intermediate files; it has not been independently verified.
+
+## Verification status
+
+All supplied aggregate result files are included, with one exclusion-linked detail row removed from the Virginia results. The source-check workflow validates Python and JavaScript syntax and parses archived JSON; it does not rerun the statistical models. Missing historical datasets and preparation scripts are documented rather than reconstructed from guesses. The original software license is retained.
