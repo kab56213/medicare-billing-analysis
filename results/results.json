@@ -1,0 +1,80 @@
+{
+  "part1": {
+    "rows": 253649,
+    "share_services_paid_within_5pct_of_state_avg": 0.5609125512788592,
+    "npp_median_price_ratio": 0.8903088289420582,
+    "physician_median_price_ratio": 1.0056948605740623,
+    "markup_p10_p50_p90": [
+      1.544462131355951,
+      2.779708130646282,
+      6.8181818181818175
+    ],
+    "99214_office": {
+      "providers": 12269,
+      "allowed_p10_p50_p90": [
+        94.9,
+        121.53,
+        138.66
+      ],
+      "charge_p10_p50_p90": [
+        161,
+        250,
+        335
+      ]
+    },
+    "r2_log_price_ratio_on_npp": 0.016310383302799658
+  },
+  "part2_providers": 25642,
+  "part2_specialties": 55,
+  "part2_variance_share_within_specialty": {
+    "volume (services per patient)": 0.7281352081224803,
+    "payment per service": 0.26769711513994254
+  },
+  "part2_spread": {
+    "median_ratio_p90_to_p10_spend_per_patient_within_specialty": 3.4267265421689035
+  },
+  "part2_r2_patient_factors": 0.033628455501023446,
+  "part2_patient_coefs": {
+    "l_Bene_Avg_Risk_Scre": -0.05563265170053442,
+    "Bene_Avg_Age": 0.027949114827191257,
+    "dual_share": 0.6896378603070352,
+    "rural": -0.0793697850826078
+  },
+  "part2_resid_r2_on_volume_mix_price": 0.9113069281824605,
+  "part2_resid_r2_single": {
+    "l_srv_pb": 0.5611129704742076,
+    "l_mix_value": 0.10497473369996868,
+    "l_price_index": 0.029361160562954902
+  },
+  "part3": {
+    "scored": 16270,
+    "flagged": 326,
+    "flagged_driver_counts": {
+      "service mix": 156,
+      "price per code": 78,
+      "volume": 58,
+      "unexplained spend": 26,
+      "charge markup": 8
+    },
+    "flagged_by_specialty_top": {
+      "Chiropractic": 48,
+      "Family Practice": 28,
+      "Physician Assistant": 26,
+      "Nurse Practitioner": 25,
+      "Internal Medicine": 24,
+      "Anesthesiology": 21,
+      "Optometry": 20,
+      "Pathology": 17
+    },
+    "flagged_high_spend_share": 0.48773006134969327
+  },
+  "validation": {
+    "excluded_in_scored_set": 1
+  },
+  "em": {
+    "providers_with_50plus_visits": 7406,
+    "median_hi_share": 0.686076446118829,
+    "p90_hi_share": 1,
+    "corr_hi_share_vs_risk": 0.182354897199462
+  }
+}
