@@ -1,0 +1,3 @@
+# Data availability
+
+Raw and linked provider-level data are not included in this public repository. Obtain the relevant CMS Medicare Physician & Other Practitioners data and the October 2026 HHS-OIG LEIE snapshot from the sources in the main README. The scripts expect the original study's prepared files under `data/`, including Virginia 2024 provider and provider-service CSVs, 2019–2023 Virginia provider CSV, HCPCS descriptions, filtered LEIE CSV and national case-control/setting PSV files. These intermediate files require preparation; an end-to-end acquisition pipeline is not included. Do not publish named provider anomaly rankings.
