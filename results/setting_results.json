@@ -1,0 +1,82 @@
+{
+  "years": [
+    2019
+  ],
+  "cases": 148,
+  "controls": 14729,
+  "median_facility_share": {
+    "cases": 0,
+    "controls": 0.421
+  },
+  "auc_office_share": 0.634,
+  "corr_markup_facshare_controls": 0.165,
+  "low_markup_auc_by_setting": {
+    "office (<5% facility)": [
+      0.64,
+      92
+    ],
+    "mixed": [
+      0.665,
+      19
+    ],
+    "facility (>50%)": [
+      0.535,
+      37
+    ]
+  },
+  "cases_by_setting": {
+    "office (<5% facility)": 92,
+    "facility (>50%)": 37,
+    "mixed": 19
+  },
+  "controls_by_setting_share": {
+    "facility (>50%)": 0.482,
+    "office (<5% facility)": 0.389,
+    "mixed": 0.129
+  },
+  "or_without_setting": {
+    "zlv": [
+      1.23,
+      1.11,
+      1.36
+    ],
+    "zlm": [
+      0.82,
+      0.72,
+      0.92
+    ],
+    "zres": [
+      1.08,
+      0.95,
+      1.24
+    ]
+  },
+  "or_with_office_share": {
+    "zlv": [
+      1.25,
+      1.12,
+      1.39
+    ],
+    "zlm": [
+      0.84,
+      0.74,
+      0.96
+    ],
+    "zres": [
+      1.04,
+      0.9,
+      1.19
+    ],
+    "office": [
+      2.66,
+      1.77,
+      4.02
+    ]
+  },
+  "2019_in_directory": {
+    "cases": 0,
+    "controls": 0.774,
+    "cases_n": 148
+  },
+  "2019_in_dir_cases": 0
+}
